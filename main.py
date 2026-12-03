@@ -12,7 +12,9 @@ import os
 
 # The review: the planet's own star is treated as a faulty hotel amenity
 # that switches off every evening with no warning, no refund and no
-# explanation from staff, and the verdict is a flat one star.
+# explanation from staff, and the verdict is a flat one star. The verdict
+# joins the star rating with a semicolon so the whole review stays at
+# exactly two sentences: grievance first, verdict second.
 REVIEW = (
     "Booked a week on Earth and the local star switches itself off "
     "every evening without warning, without a refund, and without a "
